@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <p id="idTexto1"> meu <strong>texto</strong> do parágrafo</p>
+
+    <div id="divTx"></div>
+
+    <form action="">
+
+        <input type="text" id="txNome">
+        <button type="button" id="btProc">Processar</button>
+
+
+    </form>
+    
+    <script>
+
+        /*var tx = document.getElementById("idTexto1")
+        //alert(tx.innerText)
+
+        var txD = document.querySelector("#divTx")
+        txD.innerHTML = tx.innerText
+        txD.style.color = '#f00'
+        txD.style.background = '#00f'
+        */
+
+        let txNome = document.querySelector('#txNome')
+
+        var txD = document.querySelector("#divTx")
+
+        let b = document.querySelector('#btProc')
+
+        b.addEventListener('click' , exibirDados)
+
+        function exibirDados(){
+            txD.innerHTML = txNome.value
+             txD.style.background = "#0f0"
+        
+        }
+
+        function limparDados(){
+            txD.innerHTML = ''
+            txD.style.background = "#000"
+            txD.style.color = "#fff"
+        }
+
+    </script>
+
+</body>
+</html>
